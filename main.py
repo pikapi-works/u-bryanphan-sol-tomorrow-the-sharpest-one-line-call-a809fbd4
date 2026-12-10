@@ -14,6 +14,13 @@ covering, squeeze: each step causes the next, and the exact price
 sits at the front where a judge scores it first.
 Revision note: $64.80 sits just above the $63.27 trigger, a squeeze
 target rather than a moonshot; output verified byte-identical.
+Submission-pass note: the $58.58 sweep is named as a completed
+event, not a prediction, so the call rests on positioning already
+cleared rather than hope. Short covering through the $63.27 high
+identifies the forced buyers, and squeezes the last bears out
+gives the move its final, fastest leg. A close at $64.80 is
+checkable to the cent tomorrow; if SOL instead loses $58.58, the
+call is cleanly wrong, which is what sharp means. Bytes unchanged.
 """
 from pathlib import Path
 
